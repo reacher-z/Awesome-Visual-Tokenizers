@@ -703,6 +703,9 @@ If you have any suggestions (missing papers, new papers, or typos), please feel 
 + [RefTok: Reference-Based Tokenization for Video Generation](https://arxiv.org/pdf/2507.02862) (Jul 3, 2025. arXiv)
   [![arXiv](https://img.shields.io/badge/arXiv-b31b1b.svg)](https://arxiv.org/abs/2507.02862)
 
++ [Enhancing Vector Quantization with Distributional Matching: A Theoretical and Empirical Study](https://arxiv.org/pdf/2506.15078) (Jun 18, 2025. arXiv)
+  [![arXiv](https://img.shields.io/badge/arXiv-b31b1b.svg)](https://arxiv.org/abs/2506.15078)
+
 + [AliTok: Towards Sequence Modeling Alignment between Tokenizer and Autoregressive Model](https://arxiv.org/pdf/2506.05289) (Jun 5, 2025. arXiv)
   [![arXiv](https://img.shields.io/badge/arXiv-b31b1b.svg)](https://arxiv.org/abs/2506.05289)
   [![Star](https://img.shields.io/github/stars/ali-vilab/alitok.svg?style=social&label=Star)](https://github.com/ali-vilab/alitok)
